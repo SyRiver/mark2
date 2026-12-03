@@ -57,8 +57,7 @@ class RelayMonitor:
         base_url: str = "",
         credential_target: str = "",
     ) -> None:
-        if base_url or credential_target:
-            relay_auth.configure(base_url, credential_target)
+        relay_auth.configure(base_url, credential_target)
         self.auth = auth or shared_auth()
         self._state = RelayUsageState()
         self._last_poll = 0.0
