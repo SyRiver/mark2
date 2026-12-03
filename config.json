@@ -1,0 +1,112 @@
+{
+  "window": {
+    "x": 40,
+    "y": 40,
+    "compact": false,
+    "always_on_top": true,
+    "opacity": 0.92,
+    "theme": "dark",
+    "refresh_ms": 500,
+    "hide_offline_agents": false
+  },
+  "features": {
+    "dsh_panel": true,
+    "usage_rotation": true
+  },
+  "usage": {
+    "rotation_ms": 5000
+  },
+  "relay": {
+    "enabled": false,
+    "label": "Relay",
+    "poll_ms": 30000,
+    "base_url": "",
+    "credential_target": ""
+  },
+  "temperature": {
+    "mode": "auto",
+    "poll_ms": 1000,
+    "auto_start_hwinfo": true,
+    "hwinfo_path": ""
+  },
+  "dsh": {
+    "enabled": true,
+    "sessions_dir": "~/.dsh/sessions",
+    "cache_dir": "~/.dsh/storages/session_projcache/sessions",
+    "recent_tasks": 3,
+    "mask_task_titles": true,
+    "billing_source": "dsh-account",
+    "billing_poll_ms": 60000,
+    "currency": "CNY",
+    "pricing": {
+      "deepseek-account/deepseek-flash": {
+        "input": 2.0,
+        "cache_read": 0.2,
+        "output": 3.0
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "codex",
+      "name": "Codex",
+      "process_names": [
+        "codex.exe",
+        "chatgpt.exe",
+        "codex-computer-use-swift.exe",
+        "codex-windows-sandbox-service.exe"
+      ],
+      "cmdline_keywords": [
+        "@openai/codex",
+        "\\codex\\",
+        "openai.codex"
+      ],
+      "color": "#22c55e",
+      "enabled": true
+    },
+    {
+      "id": "mimo",
+      "name": "MiMo",
+      "process_names": [
+        "xiaomi mimo.exe",
+        "mimo.exe",
+        "mimo-desktop.exe",
+        "mimocode.exe"
+      ],
+      "cmdline_keywords": [
+        "xiaomi mimo",
+        "mimocode",
+        "mimo-desktop"
+      ],
+      "color": "#38bdf8",
+      "enabled": true
+    },
+    {
+      "id": "deepseek-harness",
+      "name": "DeepSeek Harness",
+      "process_names": [
+        "deepseek harness.exe"
+      ],
+      "cmdline_keywords": [
+        "dsh-desktop",
+        "deepseek harness",
+        "\\dsh\\"
+      ],
+      "color": "#a78bfa",
+      "enabled": true
+    },
+    {
+      "id": "workbuddy",
+      "name": "WorkBuddy",
+      "process_names": [
+        "workbuddy.exe"
+      ],
+      "cmdline_keywords": [
+        "\\workbuddy\\",
+        ".workbuddy"
+      ],
+      "color": "#f59e0b",
+      "enabled": true
+    }
+  ]
+}
